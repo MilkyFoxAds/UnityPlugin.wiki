@@ -1,13 +1,10 @@
-* [Getting started](https://github.com/Flymob/Unity-Plugin/wiki#getting-started)
-    * [Requirements and Dependencies](https://github.com/Flymob/Unity-Plugin/wiki#requirements-and-dependencies)
-    * [Integration](https://github.com/Flymob/Unity-Plugin/wiki#integration)
-       * [Android](https://github.com/Flymob/Unity-Plugin/wiki#android)
-* [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
-* [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#javascript)
+* [Requirements and Dependencies](https://github.com/MilkyFoxAds/UnityPlugin/wiki#requirements-and-dependencies)
+* [Integration](https://github.com/MilkyFoxAds/UnityPlugin/wiki#integration)
+    * [Android](https://github.com/MilkyFoxAds/UnityPlugin/wiki#android)
+* [Interstitial](https://github.com/MilkyFoxAds/UnityPlugin/wiki#interstitial)
+* [Rewarded Video](https://github.com/MilkyFoxAds/UnityPlugin/wiki#rewarded-video)
 
 
-Getting started
-=====
 Requirements and Dependencies
 -----------------------
 * Unity 5.0.0 and up;
