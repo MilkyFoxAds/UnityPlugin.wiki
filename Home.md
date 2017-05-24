@@ -11,7 +11,9 @@ Requirements and Dependencies
 
 Integration
 =====
-Get latest plugin and add it to your project. (Just click on MilkyFoxSdkUnity_version.unitypackage when your project is opened in Unity).
+Get latest plugin and add it to your project.
+https://github.com/MilkyFoxAds/UnityPlugin
+(Just click on MilkyFoxSdkUnity_version.unitypackage when your project is opened in Unity).
 
 Android
 -----------------------
