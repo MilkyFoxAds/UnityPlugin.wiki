@@ -6,15 +6,15 @@
 
 
 Requirements and Dependencies
------------------------
+=====
 * Unity 5.0.0 and up;
 
 Integration
------------------------
+=====
 Get latest plugin and add it to your project. (Just click on MilkyFoxSdkUnity_version.unitypackage when your project is opened in Unity).
 
-### Android
-
+Android
+-----------------------
 All should work from the box.
 
 ***
