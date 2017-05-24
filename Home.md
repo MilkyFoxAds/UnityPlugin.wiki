@@ -71,7 +71,7 @@ public class MilkyFoxInterstitialMenu : MonoBehaviour, IMilkyFoxInterstitialList
 4.Now you can display your ad.
 Use **Load()** to load add. And **Show()** for showing it.
 You should follow the following steps:
-* When you receive **FlyMobInterstitialLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded().
+* When you receive **MilkyFoxInterstitialLoad** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded().
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 
@@ -83,7 +83,7 @@ We also have MilkyFoxInterstitialStaticAdapter, see how to use it in **MilkyFoxI
 
 Rewarded Video
 =====
-1.The FlyMob SDK provides a custom static class, **MilkyFoxRewardedVideo**, that handles fetching and displaying rewarded videos.
+1.The MilkyFox SDK provides a custom static class, **MilkyFoxRewardedVideo**, that handles fetching and displaying rewarded videos.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
 You should call **MilkyFoxRewardedVideo.Initialize** to initialize rewarded video.
@@ -133,4 +133,4 @@ public class MilkyFoxRewardedVideoMenu : MonoBehaviour, IMilkyFoxRewardedVideoLi
 * Use Show() for showing ad.
 * You can check if rewarded video is loaded by **MilkyFoxRewardedVideo.IsLoaded()**.
 
-See our **FlyMobRewardedVideoTestScene**. 
+See our **MilkyFoxRewardedVideoTestScene**. 
