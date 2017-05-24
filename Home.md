@@ -22,8 +22,6 @@ Android
 -----------------------
 All should work from the box.
 
-***
-
 Interstitial
 =====
 1.The MilkyFox SDK provides a custom class, MilkyFoxInterstitial, that handles fetching and displaying fullscreen interstitial ads.
