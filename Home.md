@@ -18,6 +18,8 @@ https://github.com/MilkyFoxAds/UnityPlugin
 Just click on MilkyFoxSdkUnity_version.unitypackage when your project is opened in Unity
 ***
 
+You can enable detailed logs by setting **MilkyFox.SetDebugMode(true)**, or creating empty folder **MilkyFoxLog** in the root of the external storage of the device (android).
+
 Android
 -----------------------
 All should work from the box.
