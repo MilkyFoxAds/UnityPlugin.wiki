@@ -32,6 +32,8 @@ Interstitial
 Static Adapter
 -----------------------
 
+We recommend to use Static Adapter. It is simple and convenient.
+
 1.The MilkyFox SDK provides a custom static class, **MilkyFoxInterstitialStaticAdapter**, that handles fetching and displaying fullscreen interstitial ads.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
