@@ -2,6 +2,8 @@
 * [Integration](https://github.com/MilkyFoxAds/UnityPlugin/wiki#integration)
     * [Android](https://github.com/MilkyFoxAds/UnityPlugin/wiki#android)
 * [Interstitial](https://github.com/MilkyFoxAds/UnityPlugin/wiki#interstitial)
+    * [Static Adapter](https://github.com/MilkyFoxAds/UnityPlugin/wiki#static-adapter)
+    * [Manual](https://github.com/MilkyFoxAds/UnityPlugin/wiki#manual)
 * [Rewarded Video](https://github.com/MilkyFoxAds/UnityPlugin/wiki#rewarded-video)
 
 
@@ -29,6 +31,51 @@ Interstitial
 
 Static Adapter
 -----------------------
+
+1.The MilkyFox SDK provides a custom static class, **MilkyFoxInterstitialStaticAdapter**, that handles fetching and displaying fullscreen interstitial ads.
+To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
+
+You should call **MilkyFoxInterstitialStaticAdapter.Initialize** to initialize interstitial ads.
+```java
+MilkyFoxInterstitialStaticAdapter.Initialize(YOUR_AD_UNIT);
+```
+2.Set listener for MilkyFoxInterstitialStaticAdapter:
+```java
+public class MilkyFoxInterstitialStaticAdapterMenu : MonoBehaviour, IMilkyFoxInterstitialListener{
+    public string adUnit = "interstitial_3402:4203";
+
+    // Use this for initialization
+    void Start(){
+        MilkyFoxInterstitialStaticAdapter.Initialize(adUnit);
+        MilkyFoxInterstitialStaticAdapter.SetListener (this);
+    }
+
+    public void MilkyFoxInterstitialLoad(){
+        Debug.Log ("Load");
+    }
+
+    public void MilkyFoxInterstitialFail(){
+        Debug.Log ("Fail");
+    }
+
+    public void MilkyFoxInterstitialShow(){
+        Debug.Log ("Show");
+    }
+
+    public void MilkyFoxInterstitialClick(){
+        Debug.Log ("Click");
+    }
+
+    public void MilkyFoxInterstitialClose(){
+        Debug.Log ("Close");
+    }
+}
+
+```
+* Use Show() for showing ad.
+* You can check if interstitial ad is loaded by **MilkyFoxInterstitialStaticAdapter.IsLoaded()**.
+
+See our **MilkyFoxInterstitialStaticAdapterTestScene**. 
 
 Manual
 -----------------------
@@ -84,10 +131,6 @@ You should follow the following steps:
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 
 See our **MilkyFoxInterstitialTestScene**. 
-
-***
-We also have MilkyFoxInterstitialStaticAdapter, see how to use it in **MilkyFoxInterstitialStaticAdapterTestScene**.
-***
 
 Rewarded Video
 =====
