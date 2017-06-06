@@ -26,6 +26,12 @@ All should work from the box.
 
 Interstitial
 =====
+
+Static Adapter
+-----------------------
+
+Manual
+-----------------------
 1.The MilkyFox SDK provides a custom class, MilkyFoxInterstitial, that handles fetching and displaying fullscreen interstitial ads.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
