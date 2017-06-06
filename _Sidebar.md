@@ -2,4 +2,6 @@
 * [Integration](https://github.com/MilkyFoxAds/UnityPlugin/wiki#integration)
     * [Android](https://github.com/MilkyFoxAds/UnityPlugin/wiki#android)
 * [Interstitial](https://github.com/MilkyFoxAds/UnityPlugin/wiki#interstitial)
+    * [Static Adapter](https://github.com/MilkyFoxAds/UnityPlugin/wiki#static-adapter)
+    * [Manual](https://github.com/MilkyFoxAds/UnityPlugin/wiki#manual)
 * [Rewarded Video](https://github.com/MilkyFoxAds/UnityPlugin/wiki#rewarded-video)
